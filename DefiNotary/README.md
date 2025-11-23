@@ -33,3 +33,4 @@ DefiNotary/
 │   ├── DefiNotaryProperty.t.sol # Unit tests for property module
 ├── foundry.toml                # Foundry project configuration
 └── README.md                   # Project documentation
+└── ERRORS.md                   # Project code errors requires
